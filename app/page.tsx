@@ -47,7 +47,7 @@ export default function Home() {
               Hi, I&apos;m Chris
             </h1>
             <p className={`text-gray-500/60 text-base leading-relaxed ${getAnimationClass(1)}`} suppressHydrationWarning>
-              I am a student at Blue Valley High school learning about new opportunities and exploring new possibilities.
+              I am studying Computer Science at Notre Dame learning about new opportunities and exploring new possibilities.
               Get to know more about me through my {" "}
               <Link href="/writing" className="text-black hover:opacity-70 transition-opacity">writing</Link>.
             </p>
